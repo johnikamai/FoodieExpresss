@@ -1,0 +1,105 @@
+Gender=Male,Age,Main_App,monthly_frequency,Hours_Spent,Night_Shopping,Discount_Influence,Buy_Now,Cart_Abandon,Payment,Monthly_Spend,Mood,Planned_Purchase,Target_Attribute
+0,19,Meesho,5,2,Yes,Sometimes,Never,Often,UPI,300,Anxious,Yes,Moderate Impulsive
+0,19,Amazon,2,1.5,Yes,Sometimes,Sometimes,Sometimes,Card,500,Calm,Yes,Moderate Impulsive
+0,19,Flipkart,3,2.5,Yes,Never,Never,Sometimes,UPI,2000,Anxious,No,Moderate Impulsive
+0,20,Meesho,1,9,Yes,Sometimes,Never,Often,COD,0,Anxious,No,Highly Impulsive
+0,19,Meesho,5,3,Yes,Sometimes,Often,Sometimes,COD,400,Anxious,No,Moderate Impulsive
+1,26,Amazon,3,3,No,Never,Sometimes,Often,COD,200,Calm,Yes,Moderate Impulsive
+0,25,Flipkart,1,2,No,Often,Never,Sometimes,UPI,500,Calm,No,Moderate Impulsive
+0,20,Meesho,6,4,Yes,Never,Never,Sometimes,Card,1000,Calm,Yes,Moderate Impulsive
+1,27,Amazon,4,1,Yes,Sometimes,Sometimes,Often,UPI,2000,Calm,No,Moderate Impulsive
+0,21,Meesho,2,12,No,Everytime,Never,Sometimes,COD,600,Calm,Yes,Highly Impulsive
+1,25,Amazon,7,2,Yes,Often,Sometimes,Often,UPI,700,Normal,No,Highly Impulsive
+0,19,Flipkart,6,4,No,Sometimes,Sometimes,Sometimes,UPI,500,Calm,No,Moderate Impulsive
+0,19,Amazon,3,2,Yes,Sometimes,Sometimes,Often,UPI,2000,Calm,Yes,Moderate Impulsive
+1,18,Meesho,30,5,Yes,Sometimes,Never,Sometimes,UPI,2000,Calm,Yes,Moderate Impulsive
+0,18,Meesho,5,4,Yes,Sometimes,Never,Often,COD,300,Anxious,No,Highly Impulsive
+0,25,Meesho,3,5,Yes,Often,Sometimes,Never,COD,1000,Anxious,Yes,Highly Impulsive
+0,19,Amazon,4,3,No,Sometimes,Sometimes,Sometimes,COD,500,Calm,No,Moderate Impulsive
+1,25,Meesho,4,5,No,Sometimes,Never,Sometimes,COD,500,Calm,No,Planned
+0,19,Meesho,2,2.5,Yes,Everytime,Never,Often,COD,300,Normal,No,Moderate Impulsive
+0,24,Amazon,1,6,Yes,Sometimes,Sometimes,Always,COD,1750,Anxious,Yes,Highly Impulsive
+1,21,Meesho,7,5,No,Sometimes,Sometimes,Often,COD,400,Calm,No,Moderate Impulsive
+0,18,Flipkart,5,6,Yes,Sometimes,Never,Sometimes,COD,1500,Calm,Yes,Moderate Impulsive
+0,18,Flipkart,15,3,No,Sometimes,Never,Often,COD,500,Calm,Yes,Moderate Impulsive
+0,27,Amazon,4,3,Yes,Sometimes,Never,Sometimes,COD,2000,Calm,No,Moderate Impulsive
+0,19,Meesho,1,2,Yes,Sometimes,Sometimes,Sometimes,UPI,300,Calm,No,Moderate Impulsive
+1,19,Flipkart,5,5,Yes,Sometimes,Never,Often,Card,300,Calm,No,Moderate Impulsive
+1,20,Ajio,2,10,Yes,Never,Never,Sometimes,UPI,800,Bored,No,Planned
+0,19,Amazon,3,2,Yes,Sometimes,Often,Often,COD,2000,Calm,Yes,Highly Impulsive
+0,27,Flipkart,10,1.5,No,Never,Never,Sometimes,COD,500,Calm,Yes,Planned
+0,18,Flipkart,3,1,No,Often,Never,Often,UPI,200,Calm,Yes,Moderate Impulsive
+0,20,Amazon,5,4,Yes,Never,Sometimes,Sometimes,Card,300,Calm,Yes,Moderate Impulsive
+1,28,Myntra,2,2,Yes,Sometimes,Never,Often,UPI,1000,Calm,No,Moderate Impulsive
+0,26,Meesho,3,5,No,Everytime,Sometimes,Sometimes,COD,2000,Calm,Yes,Highly Impulsive
+0,24,Myntra,9,3.5,Yes,Often,Sometimes,Often,UPI,600,Calm,No,Highly Impulsive
+1,19,Meesho,1,1,No,Sometimes,Sometimes,Sometimes,UPI,700,Anxious,No,Moderate Impulsive
+1,26,Meesho,8,3,Yes,Sometimes,Never,Often,UPI,500,Anxious,No,Highly Impulsive
+1,26,Amazon,8,3,Yes,Sometimes,Never,Never,UPI,2000,Anxious,Yes,Moderate Impulsive
+0,19,Meesho,5,2,Yes,Sometimes,Sometimes,Sometimes,COD,2000,Happy,No,Highly Impulsive
+0,19,Flipkart,1,1,Yes,Sometimes,Never,Often,COD,200,Anxious,Yes,Planned
+1,25,Amazon,1,0.5,Yes,Sometimes,Never,Always,COD,500,Calm,Yes,Moderate Impulsive
+1,27,Amazon,1,2.5,No,Everytime,Sometimes,Often,COD,500,Anxious,Yes,Moderate Impulsive
+0,19,Meesho,0,0.1,No,Sometimes,Sometimes,Sometimes,COD,300,Happy,Yes,Highly Impulsive
+0,19,Ajio,1,24,No,Sometimes,Never,Sometimes,COD,1800,Bored,Yes,Highly Impulsive
+0,19,Myntra,1,0.2,No,Sometimes,Never,Often,COD,300,Happy,No,Moderate Impulsive
+0,19,Ajio,2,1.5,No,Sometimes,Never,Sometimes,COD,2000,Calm,Yes,Moderate Impulsive
+1,25,Myntra,10,0.5,No,Sometimes,Often,Often,COD,600,Normal,No,Moderate Impulsive
+0,18,Myntra,2,1,Yes,Often,Sometimes,Sometimes,UPI,2000,Calm,Yes,Planned
+1,18,Flipkart,3,2,No,Sometimes,Never,Sometimes,COD,600,Calm,Yes,Highly Impulsive
+0,19,Ajio,3,8,Yes,Sometimes,Never,Often,UPI,700,Happy,Yes,Planned
+0,19,Myntra,1,1,No,Sometimes,Sometimes,Sometimes,UPI,500,Calm,Yes,Moderate Impulsive
+0,18,Meesho,1,1,No,Sometimes,Never,Often,UPI,2000,Calm,No,Moderate Impulsive
+0,19,Amazon,3,2,No,Often,Sometimes,Sometimes,UPI,2000,Calm,No,Planned
+0,18,Amazon,1,2,No,Sometimes,Sometimes,Often,COD,300,Calm,Yes,Planned
+0,19,Amazon,1,10,No,Sometimes,Sometimes,Sometimes,COD,600,Calm,Yes,Highly Impulsive
+0,18,Amazon,1,5,Yes,Everytime,Never,Often,COD,500,Anxious,No,Moderate Impulsive
+0,18,Meesho,2,0.5,No,Sometimes,Never,Never,COD,500,Happy,Yes,Moderate Impulsive
+0,17,Meesho,1,2,No,Sometimes,Sometimes,Sometimes,COD,300,Happy,No,Highly Impulsive
+0,18,Meesho,1,1.5,No,Sometimes,Sometimes,Sometimes,COD,1700,Happy,Yes,Highly Impulsive
+0,20,Meesho,2,24,Yes,Sometimes,Never,Often,COD,500,Happy,Yes,Planned
+0,19,'Tata Cliq',1,1,Yes,Sometimes,Never,Always,COD,700,Calm,No,Moderate Impulsive
+0,18,Flipkart,0,4,No,Sometimes,Sometimes,Often,COD,800,Anxious,No,Moderate Impulsive
+0,19,Meesho,3,2,Yes,Sometimes,Sometimes,Sometimes,COD,2000,Calm,Yes,Planned
+1,20,Amazon,2,1,Yes,Sometimes,Often,Always,UPI,300,Calm,Yes,Moderate Impulsive
+0,19,Meesho,4,3,Yes,Never,Sometimes,Never,Card,400,Happy,Yes,Planned
+1,25,Flipkart,1,0.5,No,Never,Never,Never,UPI,2000,Calm,No,Moderate Impulsive
+0,21,Myntra,3,2,Yes,Sometimes,Often,Sometimes,COD,0,Happy,No,Highly Impulsive
+1,22,Amazon,5,4,Yes,Often,Often,Always,COD,900,Anxious,No,Planned
+0,18,Ajio,2,1,No,Sometimes,Sometimes,Never,COD,200,Calm,Yes,Planned
+1,24,Meesho,3,2,Yes,Never,Sometimes,Always,UPI,700,Calm,No,Highly Impulsive
+0,20,Flipkart,6,5,Yes,Sometimes,Often,Often,Card,1000,Happy,Yes,Planned
+1,19,Amazon,2,1,No,Never,Never,Never,UPI,2000,Calm,No,Highly Impulsive
+0,23,Myntra,4,3,Yes,Often,Often,Always,COD,600,Anxious,Yes,Planned
+1,27,Flipkart,1,0.2,No,Never,Never,Never,UPI,700,Calm,No,Highly Impulsive
+0,19,Meesho,5,4,Yes,Sometimes,Often,Sometimes,UPI,500,Happy,No,Moderate Impulsive
+1,21,Amazon,3,2,Yes,Sometimes,Sometimes,Always,UPI,2000,Normal,Yes,Planned
+0,18,Ajio,1,0.4,No,Never,Never,Never,UPI,2000,Calm,Yes,Planned
+1,26,Myntra,2,1,Yes,Sometimes,Sometimes,Always,COD,300,Calm,No,Highly Impulsive
+0,22,Amazon,4,3,Yes,Often,Often,Often,COD,800,Anxious,Yes,Highly Impulsive
+1,19,Meesho,6,5,Yes,Often,Often,Always,COD,500,Happy,No,Planned
+0,20,Flipkart,2,1,Yes,Never,Sometimes,Never,COD,500,Calm,No,Planned
+1,28,Amazon,1,0.15,No,Never,Never,Never,COD,300,Calm,No,Moderate Impulsive
+0,24,Myntra,3,2,Yes,Sometimes,Often,Always,COD,1500,Happy,Yes,Moderate Impulsive
+1,23,Ajio,2,1,Yes,Sometimes,Sometimes,Sometimes,COD,700,Normal,No,Highly Impulsive
+0,19,Meesho,5,4,Yes,Often,Often,Never,UPI,1000,Happy,Yes,Planned
+1,25,Flipkart,1,0.5,No,Never,Never,Never,COD,600,Calm,Yes,Moderate Impulsive
+0,21,Amazon,3,2,Yes,Sometimes,Sometimes,Often,UPI,2000,Calm,No,Highly Impulsive
+1,20,Myntra,4,3,Yes,Often,Often,Always,UPI,3000,Anxious,No,Planned
+0,22,Ajio,2,1,No,Never,Sometimes,Never,Card,300,Calm,No,Planned
+1,27,Amazon,1,0.2,No,Never,Never,Never,UPI,2000,Calm,No,Highly Impulsive
+0,18,Flipkart,4,3,Yes,Sometimes,Often,Sometimes,COD,2000,Happy,Yes,Moderate Impulsive
+1,24,Meesho,3,2,Yes,Sometimes,Sometimes,Always,COD,0,Normal,No,Planned
+0,20,Myntra,2,1,No,Never,Never,Never,COD,100,Calm,Yes,Highly Impulsive
+1,22,Amazon,5,4,Yes,Often,Often,Always,UPI,200,Anxious,Yes,Moderate Impulsive
+0,23,Ajio,3,2,Yes,Sometimes,Sometimes,Often,Card,500,Calm,Yes,Planned
+1,19,Flipkart,2,1,No,Never,Sometimes,Never,UPI,1000,Calm,No,Highly Impulsive
+0,21,Meesho,6,5,Yes,Often,Often,Sometimes,COD,2000,Happy,Yes,Planned
+1,26,Amazon,1,0.5,No,Never,Never,Never,UPI,600,Calm,No,Moderate Impulsive
+0,24,Myntra,4,3,Yes,Sometimes,Often,Always,UPI,700,Happy,No,Moderate Impulsive
+1,20,Ajio,3,2,Yes,Sometimes,Sometimes,Always,UPI,500,Normal,No,Planned
+0,19,Flipkart,2,1,No,Never,Never,Never,UPI,2000,Calm,Yes,Planned
+1,28,Amazon,1,0.3,No,Never,Never,Never,COD,2000,Calm,No,Highly Impulsive
+0,22,Myntra,5,4,Yes,Often,Often,Often,COD,300,Happy,No,Moderate Impulsive
+1,23,Meesho,3,2,Yes,Sometimes,Sometimes,Always,COD,900,Normal,No,Planned
+0,20,Amazon,2,1,No,Never,Never,Never,COD,500,Calm,No,Planned
