@@ -24,7 +24,7 @@ A desktop application built using Java, Java Swing, MySQL, and JDBC.
 
 ## Team
 - Ganeswari Kuramdasu
-- Rupa Devi Deyyala
+- RupaDevi Deyyala
 - Satya Sri Karri
-- Johnika Mai Karri
+- Johnika mai Karri
   
